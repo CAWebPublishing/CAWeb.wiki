@@ -7,10 +7,9 @@ Test your changes and ensure they improve the CAWeb theme
 Submit a pull request  
 
 **Required Tools:**  
-- [NPM](https://www.npmjs.com/)  
-  * GULP, used to compile SCSS/JS files.
-
-- [Composer](https://getcomposer.org/)  
-  * WPCS, used to enforce WordPress Coding Standards
+* [NPM](https://www.npmjs.com/)
+  - GULP, used to compile SCSS/JS files.
+* [Composer](https://getcomposer.org/)  
+  - WPCS, used to enforce WordPress Coding Standards
 
 
