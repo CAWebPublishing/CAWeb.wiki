@@ -1,18 +1,11 @@
-CAWeb is a WordPress Theme developement is based on the following:
+CAWeb is a WordPress Theme developed based on the [WordPress Minimum Requirements](https://wordpress.org/about/requirements/) and [WordPress Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/).
 
-WordPress Minimum Requirements
-https://wordpress.org/about/requirements/
+**Required Tools:**
 
-WordPress Coding Standards ( PHP CodeSniffer is included )
-https://github.com/WordPress/WordPress-Coding-Standards
-https://github.com/PHPCompatibility/PHPCompatibility
-https://github.com/PHPCompatibility/PHPCompatibilityWP
+[NPM](https://www.npmjs.com/) 
+- GULP, used to compile SCSS/JS files.
 
-Required Tools: 
-Composer
-https://getcomposer.org/
-
-PHP Code Sniffer
-https://github.com/squizlabs/PHP_CodeSniffer
+[Composer](https://getcomposer.org/)
+- WPCS, used to enforce WordPress Coding Standards
 
 
