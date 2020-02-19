@@ -1,4 +1,8 @@
-CAWeb is a WordPress Theme developed based on the [WordPress Minimum Requirements](https://wordpress.org/about/requirements/) and [WordPress Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/).
+The CAWeb Theme is a WordPress Theme developed by the California Department of Technology and integrates the [California State Template](https://github.com/Office-of-Digital-Innovation/California-State-Template/). 
+
+**Sources**  
+[WordPress Minimum Requirements](https://wordpress.org/about/requirements/)  
+[WordPress Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/).
 
 **Contribute / Collaborate**  
 Fork this theme  
