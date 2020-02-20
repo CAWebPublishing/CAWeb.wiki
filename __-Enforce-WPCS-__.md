@@ -1,8 +1,26 @@
-CAWeb utilizes [GULP](https://gulpjs.com/) to compile all CSS & JS files for the theme.
+CAWeb utilizes [WPCS](https://github.com/WordPress/WordPress-Coding-Standards) to enforce the WordPress Coding Standards.
 
-1. Make sure [npm](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) is installed. From a terminal, run `npm -v`  
-2. From a terminal, in the projects root directory, run `npm install`
-3. Make sure gulp is installed. From a terminal, in the projects root directory, run `gulp -v`
-4. To build all CSS & JS files, from a terminal in the projects root directory, run `gulp build`
+1. Make sure [composer](https://getcomposer.org/) is installed. From a terminal, run `composer --version`  
+2. From a terminal, in the projects root directory, run `composer install`
+3. Make sure wpcs is installed. From a terminal, in the projects root directory, run `.\vendor\bin\phpcs --version`
+4. (Optional) Check if php-cs-fixer is installed. From a terminal, in the projects root directory, run `.\vendor\bin\php-cs-fixer --version`
 
-For more CAWeb Theme gulp tasks, visit [here](https://github.com/Danny-Guzman/CAWeb/wiki/GULP).
+**To run the PHP_CodeSniffer for WordPress Coding Violations**  
+_The following flag can be added when running the PHP_CodeSniffer_
+`--report-file=<file location>` - Allow the results to be printed to a file.
+
+`.\vendor\bin\phpcs <filename>` - Checks a specific file.  
+`.\vendor\bin\phpcs *.php` - Checks all PHP files.  
+`.\vendor\bin\phpcs ./<directory name>/` - Checks all files in a given directory.  
+
+
+**To run the PHP Code Beautifier and Fixer**  
+`.\vendor\bin\phpcbf <filename>` - Checks a specific file.  
+`.\vendor\bin\phpcs ./<directory name>/` - Checks all files in a given directory.  
+
+**To run the PHP CS Fixer**  
+_When using this tool please load the config file found in .circleci/caweb.php_cs_  
+`--config=.circleci/caweb.php_cs` - Load CAWeb Theme PHP CS Fixer config file.  
+
+`.\vendor\bin\php-cs-fixer <filename>` - Checks a specific file.  
+`.\vendor\bin\php-cs-fixer ./<directory name>/` - all files in a given directory.  
