@@ -1,1 +1,0 @@
-CAWeb strives to adhere to the WordPress Coding Standards as much as possible.
