@@ -35,4 +35,5 @@ There are several gulp tasks available in the theme.
 `gulp prod` - Builds all of the CSS & JS theme asset files minified. 
 
 To view all gulp tasks, run `gulp --tasks`  
+
 ![caweb gulp tasks](https://raw.githubusercontent.com/wiki/Danny-Guzman/CAWeb/imgs/gulp-tasks.png)
