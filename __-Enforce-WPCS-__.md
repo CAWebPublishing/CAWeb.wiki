@@ -6,8 +6,8 @@ CAWeb utilizes [WPCS](https://github.com/WordPress/WordPress-Coding-Standards) t
 4. (Optional) Check if php-cs-fixer is installed. From a terminal, in the projects root directory, run `.\vendor\bin\php-cs-fixer --version`
 
 **To run the PHP_CodeSniffer for WordPress Coding Violations**  
-_The following flag can be added when running the PHP_CodeSniffer_
-`--report-file=<file location>` - Allow the results to be printed to a file.
+_The following flag can be added when running the PHP_CodeSniffer_  
+`--report-file=<file location>` - Outputs the results to a file.
 
 `.\vendor\bin\phpcs <filename>` - Checks a specific file.  
 `.\vendor\bin\phpcs *.php` - Checks all PHP files.  
