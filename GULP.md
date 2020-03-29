@@ -30,7 +30,7 @@ There are several gulp tasks available in the theme.
 
 `gulp beautify` - Beautify specific file if parameter is passed, otherwise beautify all PHP files.
 
-**View all gulp tasks** 
+**View all gulp tasks**  
 Run `gulp --tasks`  
 
 ![caweb gulp tasks](https://raw.githubusercontent.com/wiki/Danny-Guzman/CAWeb/imgs/gulp-tasks.png)
