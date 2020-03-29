@@ -5,7 +5,7 @@ There are several gulp tasks available in the theme.
 `--dev` - Builds files unminified.  
 `--prod`- Builds minified files.   
 
-`gulp admin-js` - Builds admin CSS files. This CSS file is used on the CAWeb Theme administrative menus only.
+`gulp admin-css` - Builds admin CSS files. This CSS file is used on the CAWeb Theme administrative menus only.
 
 `gulp frontend-css` - Builds individual cagov-version-colorscheme files. Main CSS file loaded when State CDN  option is not enabled.
 
