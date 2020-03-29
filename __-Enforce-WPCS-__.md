@@ -1,4 +1,4 @@
-CAWeb utilizes [WPCS](https://github.com/WordPress/WordPress-Coding-Standards) to enforce the WordPress Coding Standards.
+CAWeb utilizes [WPCS](https://github.com/WordPress/WordPress-Coding-Standards) to enforce WordPress Coding Standards.
 
 1. Make sure [composer](https://getcomposer.org/) is installed. From a terminal, run `composer --version`  
 2. From a terminal, in the projects root directory, run `composer install`
