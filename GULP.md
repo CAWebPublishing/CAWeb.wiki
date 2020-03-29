@@ -15,10 +15,6 @@ There are several gulp tasks available in the theme.
 
 `gulp caweb-js` - Builds individual caweb-version JS files. Main JS file loaded when State CDN option is not enabled.
 
-`gulp frontend-js` - Builds frontend JS file. Main JS file loaded when State CDN option is enabled. These are the custom scripts not provided by the State CDN Portal.
-
-`gulp a11y-js` - Builds a11y JS file. JS file loaded to correct several ADA related issues.
-
 `gulp bootstrap-js` - Builds admin bootstrap JS file. This JS file is used to enable bootstrap scripts in the CAWeb Theme administrative menus only.
 
 `gulp customizer-js` - Builds theme customizer and theme customizer control JS file. These JS files are loaded when using the WordPress Appearance->Customize feature.
