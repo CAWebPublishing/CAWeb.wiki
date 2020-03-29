@@ -21,14 +21,14 @@ There are several gulp tasks available in the theme.
 
 `gulp build` - Builds all of the CSS & JS theme asset files. 
 
+**_The following commands do not accept parameters._**  
+`gulp dev` - Builds all of the CSS & JS theme asset files unminified.  
+`gulp prod` - Builds all of the CSS & JS theme asset files minified. 
+
 **_The following commands allow for 1 parameter. If parameter is not passed then all PHP files will be beautified._**  
 `--file` - HTML/PHP file to beautify.  
 
 `gulp beautify` - Beautify specific file if parameter is passed, otherwise beautify all PHP files.
-
-**_The following commands do not accept parameters._**  
-`gulp dev` - Builds all of the CSS & JS theme asset files unminified.  
-`gulp prod` - Builds all of the CSS & JS theme asset files minified. 
 
 To view all gulp tasks, run `gulp --tasks`  
 
