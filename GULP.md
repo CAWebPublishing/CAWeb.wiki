@@ -7,7 +7,7 @@ There are several gulp tasks available in the theme.
 
 `gulp admin-css` - Builds admin CSS files. This CSS file is used on the CAWeb Theme administrative menus only.
 
-`gulp frontend-css` - Builds individual cagov-version-colorscheme files. Main CSS file loaded when State CDN  option is not enabled.
+`gulp frontend-css` - Builds individual cagov-version-colorscheme files.  
 
 `gulp bootstrap-css` - Builds admin bootstrap CSS file. This CSS file is used to style the CAWeb Theme administrative menus only.
 
