@@ -1,9 +1,4 @@
-CAWeb utilizes [WPCS](https://github.com/WordPress/WordPress-Coding-Standards) to enforce [WordPress Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/).
-
-1. Make sure [composer](https://getcomposer.org/) is installed. From a terminal, run `composer --version`  
-2. From a terminal, in the projects root directory, run `composer install`
-3. Make sure wpcs is installed. From a terminal, in the projects root directory, run `.\vendor\bin\phpcs --version`
-4. (Optional) Check if php-cs-fixer is installed. From a terminal, in the projects root directory, run `.\vendor\bin\php-cs-fixer --version`
+![CAWeb Logo](https://user-images.githubusercontent.com/13723805/29735384-6c10ea28-89ad-11e7-9484-6fc0e1416d8f.png)
 
 **To run the PHP_CodeSniffer for WordPress Coding Violations**  
 _The following flag can be added when running the PHP_CodeSniffer_  
