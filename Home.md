@@ -4,7 +4,7 @@ The CAWeb Theme is a WordPress Theme developed by the California Department of T
 
 **Required Tools:**  
 * [NPM](https://www.npmjs.com/)
-  - GULP, used to compile SCSS/JS files.
+  - [GULP](https://gulpjs.com/), used to compile SCSS/JS files.
 * [Composer](https://getcomposer.org/)  
   - [WPCS](https://github.com/WordPress/WordPress-Coding-Standards), used to enforce WordPress Coding Standards.  
 
