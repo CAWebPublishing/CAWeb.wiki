@@ -24,3 +24,12 @@ _When using this tool please load the config file found in .circleci/caweb.php_c
 
 `.\vendor\bin\php-cs-fixer <filename>` - Checks a specific file.  
 `.\vendor\bin\php-cs-fixer ./<directory name>/` - all files in a given directory.  
+
+**Tools**   
+[WPCS w/ PHP_CodeSniffer](https://github.com/WordPress/WordPress-Coding-Standards)  
+[PHPCompatibility](https://github.com/PHPCompatibility/PHPCompatibility)  
+[PHPCompatibilityWP](https://github.com/PHPCompatibility/PHPCompatibilityWP)  
+[PHP CS Fixer](https://github.com/FriendsOfPHP/PHP-CS-Fixer)  
+
+**Sources**  
+[PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer/wiki)
