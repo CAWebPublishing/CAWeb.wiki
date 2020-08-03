@@ -1,14 +1,19 @@
 ![CAWeb Logo](https://user-images.githubusercontent.com/13723805/29735384-6c10ea28-89ad-11e7-9484-6fc0e1416d8f.png)
 
-# Contribute / Collaborate
-1. Fork this theme.
-2. Create your changes
-3. Test your changes.
-4. Submit a pull request
+The CAWeb Theme is a WordPress Theme developed by the California Department of Technology and integrates the [California State Template](https://github.com/Office-of-Digital-Innovation/California-State-Template/). CAWeb strives to adhere to the [WordPress Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/) as much as possible. Several tools are included with the CAWeb Theme to help facilitate WordPress Coding Standards enforcement.  
 
-# Build and Test
-1. Create a LAMP stack 
-2. Install WordPress
-3. Install the [Divi](https://www.elegantthemes.com/gallery/divi/) (you must purchase a license) Theme.  
-4. Install the [CAWeb](https;//github.com/Office-of-Digital-Innovation/CAWeb/releases/) Theme.  
-5. Perform related tests  
+**Required Tools:**  
+* [NPM](https://www.npmjs.com/)
+  - GULP, used to compile SCSS/JS files.
+* [Composer](https://getcomposer.org/)  
+  - [WPCS](https://github.com/WordPress/WordPress-Coding-Standards), used to enforce WordPress Coding Standards.  
+
+**Contribute / Collaborate**  
+Fork this theme  
+Create your changes  
+Test your changes  
+Submit a pull request  
+
+**Sources**  
+[WordPress Minimum Requirements](https://wordpress.org/about/requirements/)  
+[WordPress Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/).
