@@ -1,4 +1,4 @@
-There are several gulp tasks available in the theme.
+CAWeb utilizes GULP to compile all CSS & JS files for the theme, there are several gulp tasks available in the theme.
 
 **gulp Commands**  
 **_The following commands allow for 2 parameters_**  
