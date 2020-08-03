@@ -8,6 +8,20 @@ The CAWeb Theme is a WordPress Theme developed by the California Department of T
 * [Composer](https://getcomposer.org/)  
   - [WPCS](https://github.com/WordPress/WordPress-Coding-Standards), used to enforce WordPress Coding Standards.  
 
+**WordPress Code Enforcement**  
+CAWeb utilizes [WPCS](https://github.com/WordPress/WordPress-Coding-Standards) to enforce [WordPress Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/). For information on how to enforce standards, see [here](https://github.com/Danny-Guzman/CAWeb/wiki/Enforce-WPCS).
+1. Make sure [composer](https://getcomposer.org/) is installed. From a terminal, run `composer --version`  
+2. From a terminal, in the projects root directory, run `composer install`
+3. Make sure wpcs is installed. From a terminal, in the projects root directory, run `.\vendor\bin\phpcs --version`
+4. (Optional) Check if php-cs-fixer is installed. From a terminal, in the projects root directory, run `.\vendor\bin\php-cs-fixer --version`  
+
+**Compiling CSS/JS**  
+CAWeb utilizes [GULP](https://gulpjs.com/) to compile all CSS & JS files for the theme. For more CAWeb Theme gulp tasks, see [here](https://github.com/Danny-Guzman/CAWeb/wiki/GULP).
+1. Make sure [npm](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) is installed. From a terminal, run `npm -v`  
+2. From a terminal, in the projects root directory, run `npm install`
+3. Make sure gulp is installed. From a terminal, in the projects root directory, run `gulp -v`
+4. To build all CSS & JS files, from a terminal in the projects root directory, run `gulp build`  
+
 **Contribute / Collaborate**  
 Fork this theme  
 Create your changes  
