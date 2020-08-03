@@ -1,3 +1,3 @@
 #### How To's  
-* [Compile CSS & JS](https://github.com/Danny-Guzman/CAWeb/wiki/__-Compile-CSS-&-JS-__)
+* [Compile CSS & JS](https://github.com/Danny-Guzman/CAWeb/wiki/GULP)
 * [Enforce WPCS](https://github.com/Danny-Guzman/CAWeb/wiki/Enforce-WPCS)
